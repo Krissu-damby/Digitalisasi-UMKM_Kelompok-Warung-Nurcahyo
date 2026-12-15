@@ -31,7 +31,7 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
-android/local.properties
+android/local.propertiesgit init
 /coverage/
 
 # Symbolication related
